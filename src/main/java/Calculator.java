@@ -20,9 +20,10 @@ public class Calculator {
     }
 
     public int solver() {
-        // (10 + 5) * 4 - 20 / 2 = 50
         return dif(times(add(10, 5), 4), div(20, 2));
-        // (30 - 10) * 3 + 40 / 5 = 68
+    }
+
+    public int solverSecond() {
         return add(times(dif(30, 10), 3), div(40, 5));
     }
 }
