@@ -39,6 +39,10 @@ class CalculatorTest {
     @Test
     void solver() {
         assertEquals(50, calculator.solver());
-        assertEquals(68, calculator.solver());
+    }
+    
+    @Test
+    void solverSecond() {
+        assertEquals(68, calculator.solverSecond());
     }
 }
